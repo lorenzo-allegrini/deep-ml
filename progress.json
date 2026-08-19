@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:42:04.129Z",
+  "generated_at": "2026-12-11T19:42:06.865Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -13,6 +13,123 @@
       "last_pushed_at": "2026-02-15T15:13:45.847Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-08-19T11:21:43.215Z",
+      "last_pushed_at": "2026-08-19T11:21:43.215Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2026-08-19T11:24:58.761Z",
+      "last_pushed_at": "2026-08-19T11:24:58.761Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-08-19T11:47:32.428Z",
+      "last_pushed_at": "2026-08-19T11:47:32.428Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:4": {
+      "kind": "problem",
+      "id": "4",
+      "title": "Calculate Mean by Row or Column",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/4",
+      "path": "problems/0004-calculate-mean-by-row-or-column",
+      "first_solved_at": "2026-08-19T11:58:22.416Z",
+      "last_pushed_at": "2026-08-19T11:58:22.416Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-08-19T12:09:34.542Z",
+      "last_pushed_at": "2026-08-19T12:09:34.542Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-08-19T12:16:46.914Z",
+      "last_pushed_at": "2026-08-19T12:16:46.914Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:27": {
+      "kind": "problem",
+      "id": "27",
+      "title": "Transformation Matrix from Basis B to C",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/27",
+      "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
+      "first_solved_at": "2026-08-19T12:29:52.455Z",
+      "last_pushed_at": "2026-08-19T12:29:52.455Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2026-08-19T18:25:20.747Z",
+      "last_pushed_at": "2026-08-19T18:25:20.747Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-08-19T18:26:34.166Z",
+      "last_pushed_at": "2026-08-19T18:26:34.166Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
