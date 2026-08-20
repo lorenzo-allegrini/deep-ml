@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:42:06.865Z",
+  "generated_at": "2026-12-11T19:42:09.735Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -130,6 +130,84 @@
       "last_pushed_at": "2026-08-19T18:26:34.166Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2026-08-20T19:15:22.020Z",
+      "last_pushed_at": "2026-08-20T19:15:22.020Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:65": {
+      "kind": "problem",
+      "id": "65",
+      "title": "Implement Compressed Row Sparse Matrix (CSR) Format Conversion",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/65",
+      "path": "problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion",
+      "first_solved_at": "2026-08-20T21:40:28.371Z",
+      "last_pushed_at": "2026-08-20T21:40:28.371Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-08-20T21:59:45.484Z",
+      "last_pushed_at": "2026-08-20T21:59:45.484Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:67": {
+      "kind": "problem",
+      "id": "67",
+      "title": "Implement Compressed Column Sparse Matrix Format (CSC)",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/67",
+      "path": "problems/0067-implement-compressed-column-sparse-matrix-format-csc",
+      "first_solved_at": "2026-08-20T22:07:30.392Z",
+      "last_pushed_at": "2026-08-20T22:07:30.392Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:118": {
+      "kind": "problem",
+      "id": "118",
+      "title": "Compute the Cross Product of Two 3D Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/118",
+      "path": "problems/0118-compute-the-cross-product-of-two-3d-vectors",
+      "first_solved_at": "2026-08-20T22:08:14.244Z",
+      "last_pushed_at": "2026-08-20T22:08:14.244Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:84": {
+      "kind": "problem",
+      "id": "84",
+      "title": "Phi Transformation for Polynomial Features",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/84",
+      "path": "problems/0084-phi-transformation-for-polynomial-features",
+      "first_solved_at": "2026-08-20T22:14:43.733Z",
+      "last_pushed_at": "2026-08-20T22:14:43.733Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
