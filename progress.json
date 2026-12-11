@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:42:15.660Z",
+  "generated_at": "2026-12-11T19:42:18.386Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -309,7 +309,7 @@
       "url": "https://www.deep-ml.com/math-problems/7",
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-10T14:31:48.573Z",
-      "last_pushed_at": "2026-12-10T14:31:48.573Z"
+      "last_pushed_at": "2026-12-11T19:42:18.383Z"
     },
     "math:8": {
       "kind": "math",
@@ -320,7 +320,7 @@
       "url": "https://www.deep-ml.com/math-problems/8",
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-10T14:34:12.432Z",
-      "last_pushed_at": "2026-12-10T14:34:12.432Z"
+      "last_pushed_at": "2026-12-11T19:42:18.383Z"
     },
     "problem:81": {
       "kind": "problem",
@@ -435,7 +435,7 @@
       "url": "https://www.deep-ml.com/math-problems/10",
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-10T18:45:33.431Z",
-      "last_pushed_at": "2026-12-10T18:45:33.431Z"
+      "last_pushed_at": "2026-12-11T19:42:18.383Z"
     },
     "problem:42": {
       "kind": "problem",
@@ -485,7 +485,7 @@
       "url": "https://www.deep-ml.com/math-problems/1",
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-11T09:00:20.957Z",
-      "last_pushed_at": "2026-12-11T09:00:20.957Z"
+      "last_pushed_at": "2026-12-11T19:42:18.383Z"
     },
     "problem:308": {
       "kind": "problem",
@@ -509,7 +509,7 @@
       "url": "https://www.deep-ml.com/math-problems/5",
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-11T09:13:20.714Z",
-      "last_pushed_at": "2026-12-11T09:13:20.714Z"
+      "last_pushed_at": "2026-12-11T19:42:18.383Z"
     },
     "problem:36": {
       "kind": "problem",
