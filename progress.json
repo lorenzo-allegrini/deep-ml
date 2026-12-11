@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:42:12.661Z",
+  "generated_at": "2026-12-11T19:42:15.660Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -462,6 +462,80 @@
       "last_pushed_at": "2026-12-10T19:34:27.487Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:127": {
+      "kind": "problem",
+      "id": "127",
+      "title": "Find Captain Redbeard's Hidden Treasure",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/127",
+      "path": "problems/0127-find-captain-redbeard-s-hidden-treasure",
+      "first_solved_at": "2026-12-11T08:54:37.129Z",
+      "last_pushed_at": "2026-12-11T08:54:37.129Z",
+      "language": "python",
+      "lines": 13
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-12-11T09:00:20.957Z",
+      "last_pushed_at": "2026-12-11T09:00:20.957Z"
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-12-11T09:07:09.121Z",
+      "last_pushed_at": "2026-12-11T09:07:09.121Z",
+      "language": "python",
+      "lines": 36
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-12-11T09:13:20.714Z",
+      "last_pushed_at": "2026-12-11T09:13:20.714Z"
+    },
+    "problem:36": {
+      "kind": "problem",
+      "id": "36",
+      "title": "Calculate Accuracy Score",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/36",
+      "path": "problems/0036-calculate-accuracy-score",
+      "first_solved_at": "2026-12-11T09:21:16.353Z",
+      "last_pushed_at": "2026-12-11T09:21:16.353Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-11T09:40:51.844Z",
+      "last_pushed_at": "2026-12-11T09:40:51.844Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
